@@ -6,4 +6,4 @@ You can follow my developer blog to see what I'm currently coding on now or tryi
 
 > DevBlog entries ...
 
- *  5 April 2018 - [Testing the threaded bot state][devblog05042018]
+ *  *5 April 2018* - [[Testing the threaded bot state|devblog05042018]]
