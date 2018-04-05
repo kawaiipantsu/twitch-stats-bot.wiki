@@ -6,7 +6,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 | [[/images/about.png]] About the project | [[/images/dev.png]] Developer blog | [[/images/docs.png]] Documentation |
 |---------|---------|---------|
-| [About the project](about) | [Developer blog](blog) | [Technical Documentation](docs) |
+| [About the project](About) | [Developer blog](Blog) | [Technical Documentation](Docs) |
 | Introducing the project - why I built it and what it does | Follow my thoughts, terminal output, progress | Detailed technical documentation on the project |
 
 ## Questions or need help?
