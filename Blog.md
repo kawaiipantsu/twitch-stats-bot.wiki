@@ -6,4 +6,5 @@ You can follow my developer blog to see what I'm currently coding on now or tryi
 
 > DevBlog entries ...
 
+ *  *6 April 2018* - [[Testing fifo communications and home-brew buffer queue|DevBlog-06-04-2018]]
  *  *5 April 2018* - [[Testing the threaded bot state|DevBlog-05-04-2018]]
